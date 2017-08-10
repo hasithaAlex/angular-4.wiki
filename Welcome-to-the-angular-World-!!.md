@@ -30,3 +30,6 @@ Welcome to the angular-4 wiki!
 1. Angular CLI
 1. Quickstart Seed 
 
+<a href="https://ibb.co/dToDKv"><img src="https://preview.ibb.co/gezaXF/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload my pictures</a><br />
+
+<a href="https://ibb.co/kC8xev"><img src="https://preview.ibb.co/hb5zsF/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload my pictures</a><br />
