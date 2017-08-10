@@ -21,5 +21,4 @@ Welcome to the angular-4 wiki!
 1. An Angular application is a tree of Angular components  
 1. class data can be display inside a component using string interpolation. {{}}
 
-
 ![https://ibb.co/dbaFXF](https://ibb.co/dbaFXF)
