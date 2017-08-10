@@ -33,3 +33,26 @@ Welcome to the angular-4 wiki!
 <a href="https://ibb.co/dToDKv"><img src="https://preview.ibb.co/gezaXF/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload my pictures</a><br />
 
 <a href="https://ibb.co/kC8xev"><img src="https://preview.ibb.co/hb5zsF/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload my pictures</a><br />
+
+
+## app.module.ts
+**import { BrowserModule } from '@angular/platform-browser';**
+**import { NgModule } from '@angular/core';**
+
+**import { AppComponent } from './app.component';**
+
+**@NgModule({**
+  **//all components inject here**
+  **declarations: [**
+    **AppComponent**
+  **],**
+  **//modules inject here**
+  **imports: [**
+    **BrowserModule**
+  **],**
+  **//all services inject here**
+  **providers: [],**
+  **bootstrap: [AppComponent]**
+**})**
+**export class AppModule { }**
+
