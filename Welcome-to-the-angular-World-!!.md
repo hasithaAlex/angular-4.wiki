@@ -22,3 +22,10 @@ Welcome to the angular-4 wiki!
 1. class data can be display inside a component using string interpolation. {{}}
 
 <a href="https://ibb.co/dbaFXF"><img src="https://preview.ibb.co/i0fhCF/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload my pictures</a><br />
+
+### Services 
+<a href="https://ibb.co/hL5kzv"><img src="https://preview.ibb.co/gnUCev/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload my pictures</a><br />
+
+###2 Main ways to install 
+1. Angular CLI
+1. Quickstart Seed 
