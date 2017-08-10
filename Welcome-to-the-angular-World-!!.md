@@ -36,23 +36,24 @@ Welcome to the angular-4 wiki!
 
 
 ## app.module.ts
-**import { BrowserModule } from '@angular/platform-browser';**
-**import { NgModule } from '@angular/core';**
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
 
-**import { AppComponent } from './app.component';**
+import { AppComponent } from './app.component';
 
-**@NgModule({**
-  **//all components inject here**
-  **declarations: [**
-    **AppComponent**
-  **],**
-  **//modules inject here**
-  **imports: [**
-    **BrowserModule**
-  **],**
-  **//all services inject here**
-  **providers: [],**
-  **bootstrap: [AppComponent]**
-**})**
-**export class AppModule { }**
+@NgModule({
+  //all components inject here
+  declarations: [
+    AppComponent
+  ],
+  //modules inject here
+  imports: [
+    BrowserModule
+  ],
+  //all services inject here
+  providers: [],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+
 
