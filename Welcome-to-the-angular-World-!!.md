@@ -1,6 +1,6 @@
 Welcome to the angular-4 wiki!
 
-### Angular
+###Angular
 1. Angular 2 is complete rewritten  
 1. Angular 4 is backward compatible with angular 2 
 1. Cross platform 
@@ -9,7 +9,7 @@ Welcome to the angular-4 wiki!
 ***
 
 
-### Typescript 
+###Typescript 
 1. Is supper set of Java Script.
 
 
